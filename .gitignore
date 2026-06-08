@@ -1,0 +1,49 @@
+# ── Rust / Cargo ──────────────────────────────────────
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# ── Environment & Secrets ─────────────────────────────
+.env
+*.pem
+*.key
+*.keystore
+
+# ── IDE / Editor ──────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# ── OS ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ── Build artifacts ───────────────────────────────────
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
+
+# ── Output (generated music/lyrics) ───────────────────
+*.mp3
+output.txt
+output*.txt
+
+# ── Debug / Tracing ───────────────────────────────────
+*.log
+trace-*
+
+# ── Misc ──────────────────────────────────────────────
+*.tmp
+*.temp
+*.bak
+*.orig
